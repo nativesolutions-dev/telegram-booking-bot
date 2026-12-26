@@ -1,0 +1,31 @@
+# Copy to config.yaml and edit. Times are local to the server.
+services:
+  - {name: "Haircut", price: "500 UAH", minutes: 60}
+  - {name: "Beard trim", price: "300 UAH", minutes: 30}
+  - {name: "Haircut + beard", price: "700 UAH", minutes: 90}
+
+hours:            # day: [open, close]; leave a day out to close it
+  mon: ["10:00", "19:00"]
+  tue: ["10:00", "19:00"]
+  wed: ["10:00", "19:00"]
+  thu: ["10:00", "19:00"]
+  fri: ["10:00", "19:00"]
+  sat: ["11:00", "16:00"]
+
+step_minutes: 30  # how often a new slot can start
+days_ahead: 7     # how many days clients can book ahead
+remind_hours: 2   # reminder before the visit
+
+texts:
+  welcome: "Hi! Choose a service:"
+  pick_day: "Choose a day:"
+  pick_time: "Choose a time:"
+  no_slots: "No free time on this day, please pick another one."
+  ask_contact: "Send your phone number so we can reach you if plans change."
+  share_phone: "Share phone number"
+  booked: "Done! {service}, {time}. We will remind you before the visit. /my shows your bookings."
+  slot_taken: "Sorry, this time was just taken. Press /start to pick another one."
+  no_bookings: "You have no upcoming bookings."
+  cancel: "Cancel"
+  cancelled: "Booking cancelled."
+  reminder: "Reminder: {service} today at {time}. See you!"
